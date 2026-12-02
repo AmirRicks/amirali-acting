@@ -25,7 +25,7 @@ const quickStats = [
   `5'8" · 160 lb`,
   "English + Farsi",
   "Non-union",
-  "18 paid set days",
+  "21 paid set days",
   "Salt Lake City · local hire",
 ];
 
@@ -102,6 +102,12 @@ const credits: {
   detail: string;
   year: string;
 }[] = [
+  {
+    title: "Conversion — Feature Film",
+    meta: "Background · High School Student / Water Polo Player · 90s psychological horror · Salt Lake City, Utah",
+    detail: "3 shoot days — November 28, 29 & 30, 2026",
+    year: "2026",
+  },
   {
     title: "Marshals (CBS) — Season 2",
     meta: "Background · Driver / Marshal Tech / Bar Patron · Paramount Television Studios · Utah",
@@ -361,7 +367,7 @@ export default function Home() {
             <p className="reveal mt-5 max-w-lg text-lg leading-relaxed text-ink-soft">
               I stepped on a set for the first time in July 2026 — background on
               CBS&apos;s <span className="font-semibold text-ink">Marshals</span>{" "}
-              — and I was hooked. Eighteen paid set days later across five Utah
+              — and I was hooked. Twenty-one paid set days later across six Utah
               productions, I&apos;m building this the same way I build
               everything: show up early, take the note, come back better.
             </p>
